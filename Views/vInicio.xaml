@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="lgavidiaS1.Views.vInicio"
+             Title="vInicio">
+    <VerticalStackLayout>
+        <Label 
+            Text="Taller Semana 1"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center"
+            TextColor="Red"
+            FontSize="25"/>
+        <Label 
+            Text="Formulario de Inscripción"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center"
+            TextColor="Blue"
+            FontSize="25"/>
+
+        <Label/>
+        <Image 
+            Source="logo.png"
+            WidthRequest="200"
+            HeightRequest="80"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center"/>
+
+
+        <Entry x:Name="txtCI"
+            Placeholder="Identificación: Cédula/RUC/Pasaporte"
+            Keyboard ="Numeric"
+            Margin="20"
+            BackgroundColor="White"
+               TextColor="Black">
+        </Entry>
+
+        <Button x:Name="btnGuardar"
+            Text="GUARDAR DATOS"
+            Clicked="btnGuardar_Clicked"
+            Margin="20"
+            />
+
+ 
+
+
+    </VerticalStackLayout>
+</ContentPage>
